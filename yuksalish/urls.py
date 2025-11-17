@@ -36,7 +36,7 @@ from timetable.views import (
     ParentClassLessonsView,
 )
 from dashboard.views import SuperAdminDashboard, SchoolAdminDashboard, ParentDashboard
-
+from attendance.views import MyAttendanceView
 urlpatterns = [
     path("admin/", admin.site.urls),
     # Auth
@@ -59,4 +59,5 @@ urlpatterns = [
     path("api/dashboard/super-admin/", SuperAdminDashboard.as_view()),
     path("api/dashboard/school-admin/", SchoolAdminDashboard.as_view()),
     path("api/dashboard/parent/", ParentDashboard.as_view()),
+    path("api/attendance/my/", MyAttendanceView.as_view()),
 ]
